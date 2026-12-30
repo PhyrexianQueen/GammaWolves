@@ -127,6 +127,24 @@
 	}
 ],
 "dataTableKeys": ["units"],
+"profileCard": 
+	{
+		"dataSources": ["units"],
+		"loadout": 
+			{
+				"rulesStat": "Special",
+				"showModels": true,
+				"showPoints": true,
+				"optionFields": [
+					{
+						"key": "morale",
+						"label": "Morale"
+					}
+				],
+				"detailsProperty": "specialText",
+				"omitDetails": "^(Period:|[0-9])"
+			}
+	},
 "data": 
 	{
 		"factions": [
